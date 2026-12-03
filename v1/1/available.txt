@@ -1548,3 +1548,4 @@ omd/p/prazska-integrovana-doprava/1106/20261127.tcb
 omd/p/prazska-integrovana-doprava/1106/20261128.tcb
 omd/p/prazska-integrovana-doprava/1106/20261129.tcb
 omd/p/prazska-integrovana-doprava/1106/20261130.tcb
+omd/p/prazska-integrovana-doprava/1106/20261203.tcb
